@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+:root {
+  --paper-bg: #faf6ee;
+  --paper-card: #fdfbf7;
+  --ink-charcoal: #1a1a1a;
+  --ink-muted: #524e46;
+  --paper-rule: #e7e0d3;
+  --highlighter-yellow: #fef08a;
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+  background-color: var(--paper-bg);
+  color: var(--ink-charcoal);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.notebook-lined {
+  background-color: var(--paper-card);
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 27px,
+    var(--paper-rule) 27px,
+    var(--paper-rule) 28px
+  );
+}
+
+.hatched-progress {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #1a1a1a,
+    #1a1a1a 2px,
+    transparent 2px,
+    transparent 5px
+  );
+}
